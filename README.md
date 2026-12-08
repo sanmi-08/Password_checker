@@ -1,5 +1,5 @@
 # Password_checker
-Interactive Python password validator using re to enforce minimum length, uppercase characters, digits, and special symbols.
+#Interactive Python password validator using re to enforce minimum length, uppercase characters, digits, and special symbols.
 import re
 
 def check_pass_strong(password):
